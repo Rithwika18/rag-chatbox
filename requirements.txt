@@ -1,4 +1,5 @@
 streamlit
+PyMuPDF
 pymupdf4llm
 llama-cpp-python
 rapidfuzz
