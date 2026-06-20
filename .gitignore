@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+output_sections/
+vectorstore/
+.DS_Store
+*.log
